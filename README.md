@@ -1,8 +1,20 @@
-This is the *Minesweeper (Java)* project I made myself.
+# Minesweeper (Java)
 
+Console implementation of Minesweeper written in Java.
 
-<p>You played this game when the Internet cut off, didn’t you? It is time to remember the good old days. In this project, you will create your own "Minesweeper" game. You will practice concepts frequently tested in technical interviews at top tech companies.</p>
+## Features
+- Random mine generation
+- Recursive flood fill
+- Mine marking
+- Win/loss conditions
+- Hidden/revealed board state
 
-Here's the link to the project: https://hyperskill.org/projects/77
+## Concepts practiced
+- OOP
+- Recursion
+- State management
+- 2D arrays
+- Game logic
 
-Check out my profile: https://hyperskill.org/profile/627299425
+## Technologies
+- Java 17
